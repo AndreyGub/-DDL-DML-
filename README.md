@@ -51,6 +51,12 @@ customer         | customer_id
 1.1 - 1.2 : 
 <img width="855" height="812" alt="image" src="https://github.com/user-attachments/assets/e1d98917-22c0-41a5-a429-5e80bc32f245" />
 
+1.4: Даем все права для пользователя sys_temp
+ GRANT ALL PRIVILEGES ON *.* TO 'sys_temp'@'localhost' WITH GRANT OPTION;
+ 
+1.5:  Выполняем запрос на получение списка прав для пользователя sys_temp <img width="1052" height="738" alt="image" src="https://github.com/user-attachments/assets/8ded5755-222c-4eb8-8587-796779356041" />
+
+1.8:Получаем список всех таблиц базы данных <img width="765" height="789" alt="image" src="https://github.com/user-attachments/assets/967dd1a9-f9f2-4bb7-9512-b724423c8794" />
 
 
 Задание 3*
