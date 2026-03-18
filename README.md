@@ -89,7 +89,8 @@ customer         | customer_id
 
 # Ответ:
 
-<img width="468" height="250" alt="image" src="https://github.com/user-attachments/assets/ed23bc21-99ae-496f-a10f-90480cb38272" />
+<img width="423" height="467" alt="image" src="https://github.com/user-attachments/assets/02847cee-0d1a-41cf-98c1-296255b7fed7" />
+
 
 
 Задание 3*
